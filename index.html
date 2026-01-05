@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Slider</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div class="slider-container">
+      <div class="slider-wrapper">
+        <button class="slider-arrow slider-arrow-left" id="prevBtn">
+          <svg class="caret-left-icon--small" viewBox="0 0 9 16">
+            <polyline
+              fill="none"
+              stroke-miterlimit="10"
+              points="7.3,14.7 2.5,8 7.3,1.2"
+            ></polyline>
+          </svg>
+        </button>
+
+        <div class="slider-track" id="sliderTrack">
+          <div class="slide" style="--bg-color: #1a1a2e">
+            <div class="slide-content">
+              <div class="slide-image">
+                <img
+                  src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800&h=600&fit=crop"
+                  alt="Slide 1"
+                />
+              </div>
+              <div class="slide-text">
+                <div class="text-label">NEW POST</div>
+                <h2 class="text-heading">Social Feed updates</h2>
+                <p class="text-subheading">See what's new on Facebook</p>
+                <button class="check-post-btn">Check Post</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="slide" style="--bg-color: #16213e">
+            <div class="slide-content">
+              <div class="slide-image">
+                <img
+                  src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&h=600&fit=crop"
+                  alt="Slide 2"
+                />
+              </div>
+              <div class="slide-text">
+                <div class="text-label">NEW POST</div>
+                <h1 class="text-heading">Social Feed updates</h1>
+                <p class="text-subheading">See what's new on Twitter</p>
+                <button class="check-post-btn">Check Post</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="slide" style="--bg-color: #0f3460">
+            <div class="slide-content">
+              <div class="slide-image">
+                <img
+                  src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800&h=600&fit=crop"
+                  alt="Slide 3"
+                />
+              </div>
+              <div class="slide-text">
+                <div class="text-label">NEW POST</div>
+                <h2 class="text-heading">Social Feed updates</h2>
+                <p class="text-subheading">See what's new on Instagram</p>
+                <button class="check-post-btn">Check Post</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="slide" style="--bg-color: #533483">
+            <div class="slide-content">
+              <div class="slide-image">
+                <img
+                  src="https://images.unsplash.com/photo-1501594907352-04cda38ebc29?w=800&h=600&fit=crop"
+                  alt="Slide 4"
+                />
+              </div>
+              <div class="slide-text">
+                <div class="text-label">NEW POST</div>
+                <h2 class="text-heading">Social Feed updates</h2>
+                <p class="text-subheading">See what's new on Pinterest</p>
+                <button class="check-post-btn">Check Post</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button class="slider-arrow slider-arrow-right" id="nextBtn">
+          <svg class="caret-right-icon--small" viewBox="0 0 9 16">
+            <polyline
+              fill="none"
+              stroke-miterlimit="10"
+              points="1.6,1.2 6.5,7.9 1.6,14.7"
+            ></polyline>
+          </svg>
+        </button>
+      </div>
+
+      <div class="slider-pagination" id="pagination"></div>
+    </div>
+  </body>
+</html>
